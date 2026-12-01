@@ -24,9 +24,6 @@ The objective was to provide data-driven insights and recommendations to help Le
 - **Databricks Data Agent:** Natural language data exploration and insights.
 - **Lovable:** Interactive dashboard development.
 
-## 📊 Interactive Dashboard
-
-🔗 [View LendWell Credit Risk Dashboard](YOUR-LOVABLE-LINK)
 
 ## 💡 Business Objective
 
